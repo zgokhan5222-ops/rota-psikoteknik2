@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İletişim & Konum | Rota Psikoteknik Değerlendirme Merkezi</title>
+  <meta name="description" content="Esenyurt Rota Psikoteknik Değerlendirme Merkezi konum, harita, telefon ve randevu bilgileri. Psikolog Furkan Zil yönetiminde resmi onaylı test hizmeti.">
+  <link href="locatorplus.css" rel="stylesheet">
+  
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f9f9f9; color: #333; }
+    header { background: #fff; padding: 15px 20px; border-bottom: 1px solid #ddd; }
+    nav a { margin-right: 15px; text-decoration: none; color: #333; font-weight: bold; }
+    nav a.active { color: #007bff; }
+    .container { max-width: 1100px; margin: 30px auto; padding: 25px; background: #fff; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+    .header-actions { display: flex; gap: 15px; margin-bottom: 25px; flex-wrap: wrap; }
+    .btn { padding: 12px 20px; border-radius: 5px; text-decoration: none; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; }
+    .btn-phone { background-color: #007bff; color: white; }
+    .btn-directions { background-color: #28a745; color: white; }
+    .btn-whatsapp { background-color: #25d366; color: white; }
+    .info-section { margin-top: 40px; border-top: 2px solid #eee; padding-top: 25px; }
+    .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 20px; }
+    .info-card { background: #f8f9fa; border-left: 4px solid #007bff; padding: 20px; border-radius: 6px; }
+    .info-card h3 { margin-top: 0; color: #007bff; font-size: 18px; }
+    .map-container { margin-bottom: 25px; border-radius: 8px; overflow: hidden; border: 1px solid #ddd; }
+  </style>
+
+  <script>
+    const CONFIGURATION = {
+      "locations": [
+        {
+          "title": "Rota Psikoteknik Değerlendirme Merkezi",
+          "address1": "Şehitler Mah., Gazi Cad. Dilek Apt. No:153/C Esenyurt / İstanbul",
+          "address2": "Esenyurt, İstanbul, Türkiye",
+          "coords": { "lat": 41.0320627, "lng": 28.6580782 },
+          "placeId": "ChIJJcvWhA1ftRQRcqNOihDF8W8"
+        }
+      ],
+      "mapOptions": {
+        "center": { "lat": 41.0320627, "lng": 28.6580782 },
+        "fullscreenControl": true,
+        "mapTypeControl": false,
+        "streetViewControl": true,
+        "zoom": 15,
+        "maxZoom": 17,
+        "zoomControl": true,
+        "mapId": ""
+      },
+      "mapsApiKey": "YOUR_API_KEY_HERE", // Kendi Google Maps API Anahtarınızı Buraya Yapıştırın
+      "capabilities": {
+        "input": false, "autocomplete": false, "directions": true, "distanceMatrix": false, "details": true, "actions": true
+      }
+    };
+  </script>
+  <script src="locatorplus.js" type="module"></script>
+</head>
+<body>
+
+  <!-- Üst Menü -->
+  <header>
+    <nav>
+      <a href="index.html">Ana Sayfa</a>
+      <a href="psikoteknik.html">Psikoteknik</a>
+      <a href="sofor-karti.html">Şoför Kartı</a>
+      <a href="surec.html">Süreç</a>
+      <a href="ekibimiz.html">Ekibimiz</a>
+      <a href="iletisim.html" class="active">İletişim</a>
+      <a href="https://wa.me/905469716771?text=Merhaba,%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">📲 Randevu Al</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>ROTA PSİKOTEKNİK DEĞERLENDİRME MERKEZİ</h2>
+    <p><strong>Psikolog:</strong> Furkan Zil</p>
+    <p><strong>Adres:</strong> Şehitler Mah., Gazi Cad. Dilek Apt. No:153/C Esenyurt / İstanbul</p>
+    
+    <!-- Butonlar (Düzeltilmiş Tel & WhatsApp Linkleri) -->
+    <div class="header-actions">
+      <a href="tel:+905469716771" class="btn btn-phone">📞 0546 971 67 71 Ara</a>
+      <a href="https://maps.app.goo.gl/o2vSdUwj1Q8HVGkw8?g_st=ic" target="_blank" rel="noopener" class="btn btn-directions">📍 Haritada Yol Tarifi Al</a>
+      <a href="https://wa.me/905469716771?text=Merhaba,%20psikoteknik%20testi%20ve%20randevu%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="btn btn-whatsapp">💬 WhatsApp Randevu</a>
+    </div>
+
+    <!-- Harita Ekranı -->
+    <div class="map-container">
+      <script type="module" src="https://ajax.googleapis.com/ajax/libs/@googlemaps/extended-component-library/0.6.15/index.min.js"></script>
+      <gmpx-api-loader key="YOUR_API_KEY_HERE" solution-channel="GMP_QB_locatorplus_v11_c"></gmpx-api-loader>
+      <gmpx-store-locator map-id="DEMO_MAP_ID"></gmpx-store-locator>
+    </div>
+
+    <!-- Mevzuata Uygun SSS Bölümü -->
+    <div class="info-section">
+      <h2>Sıkça Sorulan Sorular ve Bilgilendirme</h2>
+      
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>⏱️ Psikoteknik Testi Ne Kadar Sürer?</h3>
+          <p>Yasal mevzuat gereği psikoteknik değerlendirme simülasyon testi <strong>minimum 1 saat (60 dakika)</strong> sürmektedir.</p>
+        </div>
+
+        <div class="info-card">
+          <h3>📲 Belge e-Devlet'e Ne Zaman Düşer?</h3>
+          <p>Test tamamlandıktan ve uzman psikiyatrist muayenesi onaylandıktan hemen sonra raporunuz <strong>e-Devlet</strong> sistemine otomatik olarak yansır.</p>
+        </div>
+
+        <div class="info-card">
+          <h3>📄 Gerekli Evraklar Nelerdir?</h3>
+          <p>Değerlendirmeye gelirken yanınızda bulundurmanız gereken evraklar:</p>
+          <ul>
+            <li>T.C. Kimlik Kartı / Nüfus Cüzdanı</li>
+            <li>Sürücü Belgesi (Ehliyet)</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>📅 Rapor Geçerlilik Süresi</h3>
+          <p>Sağlık Bakanlığı onaylı psikoteknik değerlendirme raporlarının geçerlilik süresi düzenlendiği tarihten itibaren <strong>5 Yıldır</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İstanbul Şoför Kartı (e-TUHİM) Danışmanlığı | Rota Psikoteknik</title>
+  <meta name="description" content="Esenyurt Rota Psikoteknik Değerlendirme Merkezi ile İstanbul Şoför Kartı (e-TUHİM) başvuru, psikoteknik raporu ve evrak danışmanlık hizmeti.">
+  <link rel="stylesheet" href="style.css"> <!-- Sitenizin mevcut CSS dosyası -->
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f9f9f9; color: #333; }
+    header { background: #fff; padding: 15px 20px; border-bottom: 1px solid #ddd; }
+    nav a { margin-right: 15px; text-decoration: none; color: #333; font-weight: bold; }
+    nav a.active { color: #007bff; }
+    .container { max-width: 1100px; margin: 30px auto; padding: 20px; background: #fff; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+    .btn { padding: 12px 20px; border-radius: 5px; text-decoration: none; font-weight: bold; display: inline-block; margin-right: 10px; margin-bottom: 10px; }
+    .btn-phone { background-color: #007bff; color: white; }
+    .btn-whatsapp { background-color: #25d366; color: white; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin-top: 25px; }
+    .card { background: #f8f9fa; padding: 20px; border-radius: 8px; border-left: 4px solid #007bff; }
+    .card-highlight { background: linear-gradient(135deg, #007bff, #0056b3); color: white; padding: 25px; border-radius: 8px; }
+  </style>
+</head>
+<body>
+
+  <!-- Üst Menü / Navigation -->
+  <header>
+    <nav>
+      <a href="index.html">Ana Sayfa</a>
+      <a href="psikoteknik.html">Psikoteknik</a>
+      <a href="sofor-karti.html" class="active">Şoför Kartı</a>
+      <a href="surec.html">Süreç</a>
+      <a href="ekibimiz.html">Ekibimiz</a>
+      <a href="iletisim.html">İletişim</a>
+      <a href="https://wa.me/905469716771?text=Merhaba,%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">📲 Randevu Al</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h1>İstanbul Şoför Kartı (e-TUHİM) Danışmanlık Hizmeti</h1>
+    <p>Şoför kartı; büyükşehir belediyeleri sınırları içerisinde taksi, minibüs, servis, otobüs veya yük taşıma gibi ticari araçları kullanan sürücülerin almak zorunda olduğu resmî bir kullanım belgesidir. İstanbul'da İBB Toplu Ulaşım Hizmetleri Müdürlüğü (TUHİM) tarafından yürütülen bu kart, toplu taşıma ve ticari taşımacılıkta güvenliği sağlamak amacıyla verilir.</p>
+
+    <div style="margin: 20px 0;">
+      <a href="tel:+905469716771" class="btn btn-phone">📞 0546 971 67 71 Ara</a>
+      <a href="https://wa.me/905469716771?text=Merhaba,%20Şoför%20Kartı%20danışmanlığı%20ve%20psikoteknik%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="btn btn-whatsapp">💬 WhatsApp Danışmanlık Al</a>
+    </div>
+
+    <div class="grid">
+      <!-- Başvuru Şartları -->
+      <div class="card">
+        <h3>📋 Başvuru İçin Gereken Şartlar</h3>
+        <ul style="line-height: 1.8; padding-left: 20px;">
+          <td><strong>Ehliyet ve Yaş:</strong> Sürücü belgesinin istenen sınıfta olması (Taksi/minibüs için 22 yaşından gün almış olmak yeterlidir).</td>
+          <td><strong>Psikoteknik Raporu:</strong> e-Devlet onaylı resmi psikoteknik değerlendirme raporu.</td>
+          <td><strong>Sağlık Raporu:</strong> Ek-7 Sağlık raporu (Göz ve Dahiliye).</td>
+          <td><strong>Temiz Sicil:</strong> Adli sicil kaydının temiz olması ve belirli suçlardan hüküm giymemiş bulunmak.</td>
+          <td><strong>Testler:</strong> Alkol ve uyuşturucu madde tarama testlerinden geçmek.</td>
+          <td><strong>Eğitim:</strong> İBB Ulaşım Akademi tarafından verilen 5 günlük zorunlu eğitim ve sınav başarısı.</td>
+        </ul>
+      </div>
+
+      <!-- Rota Psikoteknik Danışmanlık Kutusu -->
+      <div class="card-highlight">
+        <h3 style="color: #fff; margin-top:0;">🤝 Rota Psikoteknik Danışmanlık Yanınızda!</h3>
+        <p>Karışık evrak takibi ve e-TUHİM başvuru adımlarıyla vakit kaybetmeyin. Psikoteknik değerlendirme raporunuzdan başvuru evraklarınızın eksiksiz hazırlanmasına kadar tüm süreçte <strong>Rota Psikoteknik Değerlendirme Merkezi</strong> olarak profesyonel danışmanlık hizmeti sunuyoruz.</p>
+        <p><strong>Detaylı Bilgi İçin:</strong> <br>📞 0546 971 67 71</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
